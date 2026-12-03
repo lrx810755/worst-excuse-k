@@ -8,6 +8,8 @@ from pathlib import Path
 
 # One line: an excuse for replying "k" to a three-paragraph message.
 # One line, 121 characters, within the 1-280 character limit.
+# Entry is 121 chars of a 280-char limit; entry.txt has no trailing newline.
+# Verified 2026-12-03: run exits 0, entry.txt byte-exact, no trailing newline.
 LINE = "My phone died mid-reply and autocorrect resurrected it as 'k'; I have since held a small funeral for the other 400 words."
 
 
